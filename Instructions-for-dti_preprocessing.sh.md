@@ -20,7 +20,7 @@ or
     dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1
 
 ***
-### Afterwards
+### Files that are created
 At the end you should have a whole bunch more files and folders in your subject's DTI folder
 
 _Files:_  
