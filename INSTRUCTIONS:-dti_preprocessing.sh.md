@@ -10,7 +10,7 @@ To run the script just type:
 
 dti_preprocessing.sh dti_data_folder sub_id  
 * eg: dti_preprocessing.sh ${dti_dir} ${sub_id}  
-* eg: dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106  
+* eg: dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1 
 
 ***
 
@@ -71,7 +71,23 @@ Folders:
     * 1106t1_V1.nii.gz
     * 1106t1_V2.nii.gz
     * 1106t1_V3.nii.gz
-
 * LOGS
-* MASKS
+    * bedpostx
+    * bet
+    * dtifit
+    * eddycorrect
+    * tbss
 * TBSS
+    * FA
+        * 1106t1_FA_FA_mask.nii.gz
+        * 1106t1_FA_FA.nii.gz
+        * 1106t1_FA_FA_to_target.log
+        * 1106t1_FA_FA_to_target.mat
+        * 1106t1_FA_FA_to_target_warp.msf
+        * 1106t1_FA_FA_to_target_warp.nii.gz
+        * reverse_fnirt_warp.nii.gz
+        * slicesdir
+        * target.nii.gz
+        * tbss_logs
+    * origdata
+        * 1106t1_FA.nii.gz
