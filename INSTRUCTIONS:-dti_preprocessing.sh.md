@@ -1,3 +1,4 @@
+## Set up
 When you start this script you should have three files in your individual subject's DTI directory:
 
 * dti.nii.gz --> your 4D dti file with each volume being an acquisition associated with a different diffusion direction.  
@@ -5,7 +6,7 @@ When you start this script you should have three files in your individual subjec
 * bvecs_orig --> the b-vector associated with each diffusion direction. This file should be 3 lines of numbers with each line representing the x,y,z components of the vectors.  
 
 ***
-
+## Run the script
 To run the script just type:  
 
 dti_preprocessing.sh dti_data_folder sub_id  
@@ -13,7 +14,7 @@ dti_preprocessing.sh dti_data_folder sub_id
 * eg: dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1 
 
 ***
-
+## Afterwards
 At the end you should have a whole bunch more files and folders in your subject's DTI folder
 
 Files:  
