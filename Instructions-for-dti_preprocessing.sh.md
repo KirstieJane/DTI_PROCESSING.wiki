@@ -17,7 +17,7 @@ dti_preprocessing.sh dti_data_folder sub_id
 ### Afterwards
 At the end you should have a whole bunch more files and folders in your subject's DTI folder
 
-Files:  
+_Files:_  
 * bvals
 * bvecs
 * bvecs_orig
@@ -27,7 +27,7 @@ Files:
 * dti_ec_brain_mask.nii.gz
 * dti_ec.ecclog
 
-Folders:  
+_Folders:_  
 * BEDPOSTX
     * bvals
     * bvecs
