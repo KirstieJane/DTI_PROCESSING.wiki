@@ -7,15 +7,31 @@ Next, unzip the folder and extract the contents.
 
 You might want to rearrange where the files go etc. That is totally fine, go ahead :)
 
+Personally, I'd suggest keeping your scripts in a particular folder. It could be called SCRIPTS (for example).
+
 ### Make your script executable
 
 Now you're ready to get started using this code. But, the script needs to be executable first.
 
-To do this type:
+To do this type from inside your SCRIPTS folder:
 
 `chmod +x dti_preprocessing.sh`
 
-### Order of processing
+### Set up your data
 Your first step is to arrange your data such that every subject has a folder containing their dti.nii.gz, bvals and bvecs_orig files. See the [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for a description of these files.
 
-Next, run the dti_preprocessing.sh script. (See [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for more information).
+So for example in your DATA directory you might see a whole bunch of folders called:
+
+* n001
+* n002
+* ...
+* n192
+
+And the insides of each of these folders would look exactly the same:
+* dti.nii.gz
+* bvals
+* bvecs_orig
+
+### dti_preprocessing.sh
+
+Now you're ready to run the dti_preprocessing.sh script. (See [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for more information).
