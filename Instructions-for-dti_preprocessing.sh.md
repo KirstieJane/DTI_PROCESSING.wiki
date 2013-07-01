@@ -14,6 +14,9 @@ To run the script just type:
 For example:  
 
     dti_preprocessing.sh ${dti_dir} ${sub_id}  
+
+or
+
     dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1
 
 ***
