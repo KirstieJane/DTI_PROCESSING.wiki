@@ -10,8 +10,10 @@ When you start this script you should have three files in your individual subjec
 To run the script just type:  
 
 dti_preprocessing.sh dti_data_folder sub_id  
-* eg: dti_preprocessing.sh ${dti_dir} ${sub_id}  
-* eg: dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1 
+
+For example:
+* dti_preprocessing.sh ${dti_dir} ${sub_id}  
+* dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1 
 
 ***
 ### Afterwards
