@@ -8,7 +8,7 @@ When you start this script you should have two files in your individual subject'
 ### Run the script
 To run the script just type:  
 
-    mprage_processing.sh \<mprage_dir> \<sub_id>
+    mprage_processing.sh <mprage_dir> <sub_id>
 
 For example:  
 
