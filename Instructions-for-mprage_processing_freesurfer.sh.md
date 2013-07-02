@@ -1,7 +1,7 @@
 ### Set up
 When you start this script you should have all of your individual subject's mprage files in the Freesurfer analysis directory:
 
-* high_res_<subid>.nii.gz --> one subject's mprage file, for example: high_res_1106t1.nii.gz
+* high_res_\<subid>.nii.gz --> one subject's mprage file, for example: high_res_1106t1.nii.gz
 
 ***
 ### Run the script
