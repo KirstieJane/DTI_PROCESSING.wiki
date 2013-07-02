@@ -9,7 +9,7 @@ When you start this script you should have three files in your individual subjec
 ### Run the script
 To run the script just type:  
 
-    dti_preprocessing.sh \<dti_data_folder> \<sub_id>
+    dti_preprocessing.sh \<dti_data_folder> <sub_id>
 
 For example:  
 
