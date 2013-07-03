@@ -1,8 +1,9 @@
 If you've run the mprage_processing.sh script you can take some of these sentences and put them in your methods section (as appropriate).
 
 > The high resolution T1-weighted structural scan was brain extracted using FSL's Brain Extraction Tool (BET; Smith, 2002) and segmented into white matter, grey matter and cerebrospinal fluid using FMRIB'S Automated Segmentation Tool (FAST; Zhang et al, 2001).
+  
 
-> The high resolution T1-weighted structural scan was linearly registered into the MNI152 standard space using FMRIB's Linear Image Registration Tool (FLIRT; Jenkinson et al, 2002; Jenkinson et al, 2001) and further refined using FMRIB's Nonlinear Image Registration Tool (FNIRT).
+> The high resolution T1-weighted structural scan was linearly registered into the MNI152 standard space using FMRIB's Linear Image Registration Tool (FLIRT; Jenkinson et al, 2002; Jenkinson et al, 2001) and this alignment was further refined using FMRIB's Nonlinear Image Registration Tool (FNIRT).
 
 Note that I don't know of a reference for FNIRT....this might be worth checking out (it isn't on the [FNIRT help page](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FNIRT)).
 
