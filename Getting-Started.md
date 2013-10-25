@@ -1,3 +1,5 @@
+There are two steps to getting started. Setting up your data, and running the wrapper script on everyone.
+
 ### Set up your data
 Your first step is to arrange your data such that every subject has a folder containing their dti.nii.gz, bvals and bvecs_orig files (for DTI analyses), and high_res.nii.gz and center_of_mass files (for MPRAGE analyses). See the [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) or [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.
 
@@ -30,28 +32,26 @@ These are your subject IDs. You also need a **sublist** file, which literally ju
 
 > This directory sits inside the subject data directory and is named using the subject ID.
 > The inside of every subject's individual directory should look identical. This is the part that makes it very easy to do the same preprocessing steps for everyone.
+> You can find a list of all the subject IDs in the **sublist** file that is saved in the **data directory**.
 
 ####Inside the subject's individual directories:
 
-    Each of the individual subject's folders should contain two directories:
-
+Each of the individual subject's folders should contain two directories:
 * DTI
 * MPRAGE
 
-
 ####Inside the DTI directory:
 
- You should find three files:
+You should have three files:
 * dti.nii.gz
 * bvals
 * bvecs_orig
 
 (See [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for a description of these files.)
 
-
 ***Inside the MPRAGE directory:***
 
-Two files:
+You should have two files:
 * high_res.nii.gz
 * center_of_mass
 
@@ -62,7 +62,9 @@ You can do this by just clicking [here](https://raw.github.com/HappyPenguin/DTI_
 
 Save the file as wrapper.sh (or whatever you'd like to call it).
 
-Now open it in a text editor and see 
+Now open it in a text editor and see if you need to change anything. If you've set everything up as described here then you should be able to just run it....but it's worth taking a moment to see if you can understand what's going on anyway!
 
-### Edit example_wrapper.sh to fit your data
-I suggest that you rename example_wrapperNow you're ready to run the dti_preprocessing.sh script. (See [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for more information).
+### Run your wrapper.sh script
+Make sure that your wrapper is executable (I'm assuming your working on a linux system here) by changing into your **data directory** and typing `chmod +x wrapper.sh`.
+
+Now run the wrapper by typing `./wrapper.sh`.
