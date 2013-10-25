@@ -26,18 +26,16 @@ So for example, you might see a whole bunch of folders inside SUB_DATA called:
 
 These are your subject IDs. You also need a **sublist** file, which literally just contains a list of these IDs. Save this file (called sublist) in the **data directory**.
 
-    
-    
-***Inside the subject's individual directories***
+####Inside the subject's individual directories:
 
-:Each of the individual subject's folders should contain two directories:
+ Each of the individual subject's folders should contain two directories:
 * DTI
 * MPRAGE
 
 
-***Inside the DTI directory:***
+####Inside the DTI directory:
 
-:You should find three files:
+ You should find three files:
 * dti.nii.gz
 * bvals
 * bvecs_orig
