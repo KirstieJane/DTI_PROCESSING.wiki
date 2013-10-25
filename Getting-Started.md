@@ -26,8 +26,9 @@ So for example, you might see a whole bunch of folders inside SUB_DATA called:
 
 These are your subject IDs. You also need a **sublist** file, which literally just contains a list of these IDs. Save this file (called sublist) in the **data directory**.
 
-
-*Inside the subject's individual directories*
+    
+    
+***Inside the subject's individual directories***
 
 The insides of each of the individual subject's folders should look exactly the same:
 * DTI
@@ -40,13 +41,16 @@ Three files:
 * dti.nii.gz
 * bvals
 * bvecs_orig
+
 (See [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for a description of these files.)
 
 
-*Inside the MPRAGE directory:*
+***Inside the MPRAGE directory:***
+
 Two files:
 * high_res.nii.gz
 * center_of_mass
+
 (See [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.)
 
 ### Download the example_wrapper.sh script.
