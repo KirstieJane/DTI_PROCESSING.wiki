@@ -30,14 +30,14 @@ These are your subject IDs. You also need a **sublist** file, which literally ju
     
 ***Inside the subject's individual directories***
 
-The insides of each of the individual subject's folders should look exactly the same:
+:Each of the individual subject's folders should contain two directories:
 * DTI
 * MPRAGE
 
 
-*Inside the DTI directory*
+***Inside the DTI directory:***
 
-Three files:
+:You should find three files:
 * dti.nii.gz
 * bvals
 * bvecs_orig
