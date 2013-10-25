@@ -1,4 +1,4 @@
-There are two steps to getting started. Setting up your data, and running the wrapper script on everyone.
+There are three steps to getting started. Setting up your data, downloading the example_wrapper script and editing it to your needs, and running that wrapper script for all your participants.
 
 ### Set up your data
 Your first step is to arrange your data such that every subject has a folder containing their dti.nii.gz, bvals and bvecs_orig files (for DTI analyses), and high_res.nii.gz and center_of_mass files (for MPRAGE analyses). See the [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) or [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.
@@ -57,12 +57,16 @@ You should have two files:
 
 (See [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.)
 
+***
+
 ### Download the example_wrapper.sh script.
 You can do this by just clicking [here](https://raw.github.com/HappyPenguin/DTI_PROCESSING/master/example_wrapper.sh) and then saving the file to your **data directory**.
 
 Save the file as wrapper.sh (or whatever you'd like to call it).
 
 Now open it in a text editor and see if you need to change anything. If you've set everything up as described here then you should be able to just run it....but it's worth taking a moment to see if you can understand what's going on anyway!
+
+***
 
 ### Run your wrapper.sh script
 Make sure that your wrapper is executable (I'm assuming your working on a linux system here) by changing into your **data directory** and typing `chmod +x wrapper.sh`.
