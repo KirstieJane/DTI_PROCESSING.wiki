@@ -2,6 +2,7 @@
 You can do this by just clicking [here](https://raw.github.com/HappyPenguin/DTI_PROCESSING/master/example_wrapper.sh) and then saving the file to your data directory.
 
 > DEFINITION: Data directory.
+
 > When I use the term data directory I'm referring to the "top" directory that contains everything you need for your particular study. So, for example, if I were working on a calibration study I might make a directory called CALIBRATION_STUDY and all my data and analyses would be inside that directory. In this example, CALIBRATION_STUDY is my data directory.
 
 ### Set up your data
@@ -9,11 +10,14 @@ Your first step is to arrange your data such that every subject has a folder con
 
 In order to keep your data directory nice and clean I keep my subject data in a folder called SUB_DATA. This is my subject data directory.
 
-> DEFINITION: Sub data directory
+> DEFINITION: **Sub data directory**
+
 > This directory sits inside the data directory and is called SUB_DATA.
 > (It doesn't have to be called SUB_DATA, but I think it's a pretty sensible name, and that's the convention I've used for my examples)
 
-So for example in your sub data directory you might see a whole bunch of folders called:
+You data must already be in nii.gz format, and with bvecs and bvals in the FSL format. Once you have those put them into the subject's directories in your subject data dir.
+
+So for example, you might see a whole bunch of folders called:
 
 * n001
 * n002
@@ -22,9 +26,19 @@ So for example in your sub data directory you might see a whole bunch of folders
 * n193
 
 And the insides of each of these folders would look exactly the same:
+* DTI
+* MPRAGE
+
+Inside the DTI directory you need to have three files
 * dti.nii.gz
 * bvals
 * bvecs_orig
+(See [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) for a description of these files.)
+
+And inside the MPRAGE directory you need to have two files
+* high_res.nii.gz
+* center_of_mass
+(See [Instructions-for-mprage_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_preprocessing.sh) for a description of these files.)
 
 ### Run dti_preprocessing.sh
 
