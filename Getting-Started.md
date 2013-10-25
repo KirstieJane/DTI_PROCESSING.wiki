@@ -26,9 +26,15 @@ So for example, you might see a whole bunch of folders inside SUB_DATA called:
 
 These are your subject IDs. You also need a **sublist** file, which literally just contains a list of these IDs. Save this file (called sublist) in the **data directory**.
 
+> DEFINITION: **Subject's individual directory**
+
+> This directory sits inside the subject data directory and is named using the subject ID.
+> The inside of every subject's individual directory should look identical. This is the part that makes it very easy to do the same preprocessing steps for everyone.
+
 ####Inside the subject's individual directories:
 
- Each of the individual subject's folders should contain two directories:
+    Each of the individual subject's folders should contain two directories:
+
 * DTI
 * MPRAGE
 
