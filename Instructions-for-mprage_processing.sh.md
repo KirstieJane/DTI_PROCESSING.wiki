@@ -11,6 +11,7 @@ To make the center_of_mass file (note the US spelling of center) you need to ope
 Where <x> <y> <z> are the coordinates and the command is inside your subject's MPRAGE directory.
 
 For example:
+
 `echo "60 180 230" > center_of_mass`
 
 This step is just to stop the bet algorithm from getting distracted by the neck :)
