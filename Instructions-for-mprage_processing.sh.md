@@ -1,10 +1,19 @@
 ### Set up
-When you start this script you should have two files in your individual subject's MPRAGE directory:
+When you start this script you should have two files in your individual subject's HIGH_RES directory:
 
-* high_res.nii.gz --> the subject's mprage file
-* center_of_mass --> a text file containing the location of the center of mass in voxel coordinates
+* highres.nii.gz --> the subject's mprage file
+* center_of_mass --> a text file containing the location of the center of mass in voxel (not mm) coordinates
 
-To make the center_of_mass file (note the US spelling of center) you need to open up the high.res.nii.gz file and click right in the center of the corpus callosum. I generally choose the point where the fornix meets the corpus callosum, but it doesn't really matter. This step is just to stop the bet algorithm from getting distracted by the neck :)
+To make the center_of_mass file (note the US spelling of center) you need to open up the high.res.nii.gz file and click right in the center of the corpus callosum. I generally choose the point where the fornix meets the corpus callosum, but it doesn't really matter. You then save the voxel coordinates of that point to the text file with the command:
+
+`echo "<x> <y> <z>" > center_of_mass`
+
+Where <x> <y> <z> are the coordinates and the command is inside your subject's MPRAGE directory.
+
+For example:
+`echo "60 180 230" > center_of_mass`
+
+This step is just to stop the bet algorithm from getting distracted by the neck :)
 
 ***
 ### Run the script
