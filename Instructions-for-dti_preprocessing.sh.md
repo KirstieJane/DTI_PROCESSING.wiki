@@ -5,19 +5,21 @@ When you start this script you should have three files in your individual subjec
 * bvals      --> the b-value associated with each volume. This file should be just a list of numbers on one line.  
 * bvecs_orig --> the b-vector associated with each diffusion direction. This file should be 3 lines of numbers with each line representing the x,y,z components of the vectors.  
 
+There is one decision to make: whether to run bedpostx or not. This step can take quite a long time, so if you want a quick analysis then set this option to "no" otherwise type "yes".
+
 ***
 ### Run the script
 To run the script just type:  
 
-    dti_preprocessing.sh <dti_data_folder> <sub_id>
+    dti_preprocessing.sh <dti_data_folder> <sub_id> <bedpost_option>
 
 For example:  
 
-    dti_preprocessing.sh ${dti_dir} ${sub_id}  
+    dti_preprocessing.sh ${dti_dir} ${sub_id} ${bedpost_option}
 
 or
 
-    dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1
+    dti_preprocessing.sh /home/kw401/MRIMPACT/1106/t1/DTI 1106t1 no
 
 ***
 ### Files that are created
