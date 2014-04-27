@@ -16,19 +16,21 @@ For example:
 
 This step is just to stop the bet algorithm from getting distracted by the neck :)
 
+There is also an option to turn off freesurfer's recon-all step, simply by typing "no" for the freesurfer_option
+
 ***
 ### Run the script
 To run the script just type:  
 
-    mprage_processing.sh <mprage_dir> <sub_id>
+    mprage_processing.sh <mprage_dir> <sub_id> <freesurfer_option>
 
 For example:  
 
-    mprage_processing.sh ${mprage_dir} ${sub_id}  
+    mprage_processing.sh ${mprage_dir} ${sub_id} ${freesurfer_option}
 
 or
 
-    mprage_processing.sh /home/kw401/MRIMPACT/ANALYSES/1106/t1/MPRAGE 1106t1
+    mprage_processing.sh /home/kw401/MRIMPACT/ANALYSES/1106/t1/MPRAGE 1106t1 yes
 
 ***
 ### Files that are created
