@@ -1,7 +1,7 @@
 There are three steps to getting started. Setting up your data, downloading the example_wrapper script and editing it to your needs, and running that wrapper script for all your participants.
 
 ### 1. Set up your data
-Your first step is to arrange your data such that every subject has a folder containing their dti.nii.gz, bvals and bvecs_orig files (for DTI analyses), and high_res.nii.gz and center_of_mass files (for MPRAGE analyses). See the [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) or [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.
+Your first step is to arrange your data such that every subject has a folder containing their dti.nii.gz, bvals and bvecs_orig files (for DTI analyses), and highres.nii.gz and center_of_mass files (for MPRAGE analyses). See the [Instructions-for-dti_preprocessing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-dti_preprocessing.sh) or [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.
 
 Before you carry on with these instructions let's make sure we're on the same page with a couple of definitions.
 
@@ -52,7 +52,7 @@ You should have three files:
 ####Inside the MPRAGE directory:
 
 You should have two files:
-* high_res.nii.gz
+* highres.nii.gz
 * center_of_mass
 
 (See [Instructions-for-mprage_processing.sh wiki page](https://github.com/HappyPenguin/DTI_PROCESSING/wiki/Instructions-for-mprage_processing.sh) for a description of these files.)
