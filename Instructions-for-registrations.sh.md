@@ -1,19 +1,29 @@
 ### Set up
 You must have run both dti_preprocessing.sh and mprage_processing.sh to completion
 
+In particular the script looks for the following files:
+
+* ${dti_dir}/dti_ec_brain.nii.gz
+* ${dti_dir}/TBSS/FA/${sub}_FA_FA_to_target_warp.nii.gz
+* ${dti_dir}/TBSS/FA/reverse_fnirt_warp.nii.gz
+* ${mprage_dir}/highres.nii.gz
+* ${mprage_dir}/highres_brain.nii.gz
+* ${surf_dir}/mri/rawavg.mgz
+* ${surf_dir}/mri/orig.mgz
+
 ***
 ### Running the script
 To run the script just type:  
 
-    registrations.sh <dti_data_folder> <mprage_data_folder> <dti_run> <eddy_b0_vol>
+    registrations.sh <dti_data_folder> <mprage_data_folder> <surf_data_folder> <dti_run> <eddy_b0_vol>
 
 For example:  
 
-    registrations.sh ${dti_dir} ${mprage_dir} ${scan} ${b0}
+    registrations.sh ${dti_dir} ${mprage_dir} ${surf_dir} ${scan} ${b0}
 
 or:
 
-    registrations.sh 1106/t1/DTI 1106/t1/MPRAGE DTI_2A 14
+    registrations.sh 1106/t1/DTI 1106/t1/MPRAGE 1106/t1/MPRAGE/SURF DTI_2A 14
 
 ***
 ### Dealing with multiple DTI acquisitions
@@ -29,6 +39,9 @@ There will still be a REG folder created at the same level as the MPRAGE, and th
 
 ***
 ### Files that are created
+
+This code provides all the possible transformations you may need for region of interest analyses. The files that are created either give you the option to perform a linear transform (*.mat files) or a nonlinear warp (*.nii.gz files).
+
 Inside the REG folder will definitely be:
 
 _Files:_  
