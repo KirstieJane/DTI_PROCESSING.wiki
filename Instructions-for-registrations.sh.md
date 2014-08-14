@@ -8,6 +8,9 @@ In particular the script looks for the following files:
 * ${dti_dir}/TBSS/FA/reverse_fnirt_warp.nii.gz
 * ${mprage_dir}/highres.nii.gz
 * ${mprage_dir}/highres_brain.nii.gz
+
+And if you have run recon-all (with the freesurfer_option set to 'yes')
+
 * ${surf_dir}/mri/rawavg.mgz
 * ${surf_dir}/mri/orig.mgz
 
@@ -15,15 +18,21 @@ In particular the script looks for the following files:
 ### Running the script
 To run the script just type:  
 
-    registrations.sh <dti_data_folder> <mprage_data_folder> <surf_data_folder> <dti_run> <eddy_b0_vol>
+    registrations.sh <dti_data_folder> <mprage_data_folder> <surf_data_folder> <reg_folder> <dti_run> <eddy_b0_vol>
 
 For example:  
 
-    registrations.sh ${dti_dir} ${mprage_dir} ${surf_dir} ${scan} ${b0}
+    registrations.sh ${dti_dir} ${mprage_dir} ${surf_dir} ${reg_dir} ${scan} ${b0}
 
 or:
 
-    registrations.sh 1106/t1/DTI 1106/t1/MPRAGE 1106/t1/MPRAGE/SURF DTI_2A 14
+    registrations.sh 1106/t1/DTI 1106/t1/MPRAGE 1106/t1/MPRAGE/SURF 1106/t1/REG DTI_2A 14
+
+If you haven't run freesurfer then just replace the ${surf_dir} with NO:
+
+    registrations.sh ${dti_dir} ${mprage_dir} NO ${reg_dir} ${scan} ${b0}
+    
+The reg folder is the location that registration files will be saved. I suggest calling it REG and putting it at the same level as the DTI and MPRAGE folders.
 
 ***
 ### Dealing with multiple DTI acquisitions
@@ -74,3 +83,5 @@ If not they'll be in the REG folder with the files above
 * MNI152_2mm_TO_diffB0_BBR.mat
 * diffFA_TO_MNI152_direct_NL.nii.gz
 * MNI152_TO_diffFA_direct_NL.nii.gz
+
+(Note: if you've turned freesurfer_option to "no", then those files won't be created!)
