@@ -4,7 +4,11 @@ When you start this script you should have two files in your individual subject'
 * highres.nii.gz --> the subject's mprage file
 * center_of_mass --> a text file containing the location of the center of mass in voxel (not mm) coordinates
 
-To make the center_of_mass file (note the US spelling of center) you need to open up the high.res.nii.gz file and click right in the center of the corpus callosum. I generally choose the point where the fornix meets the corpus callosum, but it doesn't really matter. You then save the voxel coordinates of that point to the text file with the command:
+To make the center_of_mass file (note the US spelling of center) you need to open up the high.res.nii.gz file and click right in the center of the corpus callosum. I generally choose the point where the fornix meets the corpus callosum, but it doesn't really matter.
+
+![](https://github.com/HappyPenguin/DTI_PROCESSING/blob/master/WIKI_RESOURCES/center_of_mass_example_image_small.jpg)
+
+You then save the voxel coordinates of that point to the text file with the command:
 
 `echo "<x> <y> <z>" > center_of_mass`
 
