@@ -4,7 +4,13 @@ When you start this script you should have two files in your individual subject'
 * highres.nii.gz --> the subject's mprage file
 * center_of_mass --> a text file containing the location of the center of mass in voxel (not mm) coordinates
 
-To make the center_of_mass file (note the US spelling of center) you need to open up the high.res.nii.gz file and click right in the center of the corpus callosum. I generally choose the point where the fornix meets the corpus callosum, but it doesn't really matter.
+Your highres.nii.gz file needs to be in FSL's standard orientation (open up the MNI standard brain to see which way the nose should be facing!). You can achieve this by typing:
+
+`fslreorient2standard highres.nii.gz`
+
+Make sure you've done this *before* you create the center_of_mass file!
+
+To make the center_of_mass file (note the US spelling of center) you need to open up the highres.nii.gz file and click right in the center of the corpus callosum. I generally choose the point where the fornix meets the corpus callosum, but it doesn't really matter.
 
 ![](https://github.com/HappyPenguin/DTI_PROCESSING/blob/master/WIKI_RESOURCES/center_of_mass_example_image_small.jpg)
 
