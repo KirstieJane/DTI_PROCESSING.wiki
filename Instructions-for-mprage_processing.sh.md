@@ -6,7 +6,7 @@ When you start this script you should have two files in your individual subject'
 
 Your highres.nii.gz file needs to be in FSL's standard orientation (open up the MNI standard brain to see which way the nose should be facing!). You can achieve this by typing:
 
-`fslreorient2standard highres.nii.gz highres.nii.gz`
+`fslreorient2std highres.nii.gz highres.nii.gz`
 
 Make sure you've done this *before* you create the center_of_mass file! And note that you're overwriting the original file so make sure you know where your backup is before you run the command ;)
 
